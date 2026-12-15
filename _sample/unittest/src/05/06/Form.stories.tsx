@@ -1,12 +1,12 @@
-import { ComponentMeta, ComponentStoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { deliveryAddresses } from "./fixtures";
 import { Form } from "./Form";
 
 export default {
   component: Form,
-} as ComponentMeta<typeof Form>;
+} satisfies Meta<typeof Form>;
 
-type Story = ComponentStoryObj<typeof Form>;
+type Story = StoryObj<typeof Form>;
 
 export const NoDeliveryAddresses: Story = {
   storyName: "過去のお届け先がない場合",

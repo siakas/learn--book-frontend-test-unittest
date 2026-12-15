@@ -1,10 +1,10 @@
-import { ComponentMeta, ComponentStoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { RegisterAddress } from "./RegisterAddress";
 
 export default {
   component: RegisterAddress,
-} as ComponentMeta<typeof RegisterAddress>;
+} satisfies Meta<typeof RegisterAddress>;
 
-type Story = ComponentStoryObj<typeof RegisterAddress>;
+type Story = StoryObj<typeof RegisterAddress>;
 
 export const Default: Story = {};
