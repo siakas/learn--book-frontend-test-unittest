@@ -4,7 +4,19 @@ export default {
   coverageDirectory: "coverage",
   moduleFileExtensions: ["js", "jsx", "ts", "tsx"],
   testEnvironment: "jest-environment-jsdom",
-  transform: { "^.+\\.(ts|tsx)$": ["esbuild-jest", { sourcemap: true }] },
+  transform: {
+    "^.+\\.(ts|tsx)$": [
+      "ts-jest",
+      {
+        tsconfig: {
+          jsx: "react-jsx",
+          module: "commonjs",
+          moduleResolution: "node10",
+        },
+        diagnostics: false,
+      },
+    ],
+  },
   setupFilesAfterEnv: ["./jest.setup.ts"],
   reporters: [
     "default",

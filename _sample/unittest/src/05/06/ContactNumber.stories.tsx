@@ -1,10 +1,10 @@
-import { ComponentMeta, ComponentStoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { ContactNumber } from "./ContactNumber";
 
 export default {
   component: ContactNumber,
-} as ComponentMeta<typeof ContactNumber>;
+} satisfies Meta<typeof ContactNumber>;
 
-type Story = ComponentStoryObj<typeof ContactNumber>;
+type Story = StoryObj<typeof ContactNumber>;
 
 export const Default: Story = {};

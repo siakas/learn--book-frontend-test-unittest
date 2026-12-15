@@ -3,12 +3,12 @@ import { greet } from "./greet";
 test("モック関数は実行された", () => {
   const mockFn = jest.fn();
   mockFn();
-  expect(mockFn).toBeCalled();
+  expect(mockFn).toHaveBeenCalled();
 });
 
 test("モック関数は実行されていない", () => {
   const mockFn = jest.fn();
-  expect(mockFn).not.toBeCalled();
+  expect(mockFn).not.toHaveBeenCalled();
 });
 
 test("モック関数は実行された回数を記録している", () => {

@@ -1,4 +1,4 @@
-import { ComponentMeta, ComponentStoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { PastDeliveryAddress } from "./PastDeliveryAddress";
 
 export default {
@@ -12,9 +12,9 @@ export default {
       },
     ],
   },
-} as ComponentMeta<typeof PastDeliveryAddress>;
+} satisfies Meta<typeof PastDeliveryAddress>;
 
-type Story = ComponentStoryObj<typeof PastDeliveryAddress>;
+type Story = StoryObj<typeof PastDeliveryAddress>;
 
 export const Disabled: Story = {
   args: {
